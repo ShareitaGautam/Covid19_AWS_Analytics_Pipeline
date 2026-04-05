@@ -1,0 +1,28 @@
+COVID-19 Analytics Project
+
+This project builds a simple data pipeline using AWS services.
+
+First, raw COVID-19 data is stored in S3 (Bronze layer).
+Then the data is cleaned and transformed using PySpark in AWS Glue (Silver layer).
+After that, the data is converted into structured tables (Gold layer).
+
+Finally, the data is loaded into Amazon Redshift where we run SQL queries to analyze:
+- daily cases
+- testing data
+- positivity rate
+
+Tools used:
+- Amazon S3
+- AWS Glue (PySpark)
+- Amazon Redshift
+- Athena (for initial queries)
+
+The project shows how raw data can be processed step by step and used for analysis.
+
+This project implements an end-to-end COVID-19 data pipeline using AWS.
+
+The raw data is stored in Amazon S3 as the Bronze layer. Using AWS Glue and PySpark, the data is cleaned and transformed into a standardized format (Silver layer). Then, the data is further processed into a star schema with dimension and fact tables (Gold layer).
+
+The Gold data is loaded into Amazon Redshift using COPY commands. Finally, SQL queries are used to analyze trends such as new cases, testing data, and positivity rate.
+
+This project demonstrates data engineering concepts including ETL processing, data modeling, and data warehousing.
